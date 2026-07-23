@@ -1,0 +1,6 @@
+{
+  "name": "PacePilot",
+  "description": "Premium Running & AI Coaching Platform with GPX/TCX replay, live tracking, route planner, gear tracker, and AI coaching.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
